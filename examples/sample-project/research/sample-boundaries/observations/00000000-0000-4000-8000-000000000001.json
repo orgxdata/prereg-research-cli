@@ -1,0 +1,13 @@
+{
+  "evidence_basis": "DESIGN-HYPOTHESIS",
+  "evidence_ref": "urn:synthetic:fixture-a",
+  "experiment": "sample-boundaries",
+  "id": "00000000-0000-4000-8000-000000000001",
+  "method_notes": "Not a physical or scientific experiment: illustrative failed fixture only",
+  "phase": "BASELINE",
+  "recorded_at": "2026-10-25T00:00:00+00:00",
+  "result": "FAIL",
+  "schema": "research-lab.observation/v1",
+  "synthetic": true,
+  "verification": "UNVERIFIED_REPORT"
+}

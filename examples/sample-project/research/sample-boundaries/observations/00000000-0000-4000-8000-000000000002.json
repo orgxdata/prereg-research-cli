@@ -1,0 +1,13 @@
+{
+  "evidence_basis": "DESIGN-HYPOTHESIS",
+  "evidence_ref": "urn:synthetic:fixture-b",
+  "experiment": "sample-boundaries",
+  "id": "00000000-0000-4000-8000-000000000002",
+  "method_notes": "Illustrative passing fixture; not evidence of historical impossibility",
+  "phase": "IMPLEMENTATION",
+  "recorded_at": "2026-10-25T00:00:00+00:00",
+  "result": "PASS",
+  "schema": "research-lab.observation/v1",
+  "synthetic": true,
+  "verification": "UNVERIFIED_REPORT"
+}

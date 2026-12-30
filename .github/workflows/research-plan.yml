@@ -1,0 +1,36 @@
+name: Prepare research packet (read only)
+on:
+  workflow_dispatch:
+    inputs:
+      project_id:
+        description: 'Registered example project ID'
+        required: true
+        default: sample-project
+        type: choice
+        options: [sample-project]
+permissions:
+  contents: read
+jobs:
+  packet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - name: Validate project registry and generate packet
+        shell: bash
+        env:
+          SELECTED_PROJECT: ${{ inputs.project_id }}
+        run: |
+          python -m research_lab verify --project examples/sample-project --experiment sample-boundaries
+          python -m research_lab report --project examples/sample-project --experiment sample-boundaries > research-packet.md
+          python -m research_lab prompt --project examples/sample-project --experiment sample-boundaries > research-prompt.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unverified-research-packet
+          path: |
+            research-packet.md
+            research-prompt.txt
+          retention-days: 7

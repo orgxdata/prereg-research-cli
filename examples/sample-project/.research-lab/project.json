@@ -1,0 +1,10 @@
+{
+  "classification": "EXPERIMENTAL",
+  "created_at": "2026-10-25T00:00:00+00:00",
+  "governing_standard": null,
+  "id": "sample-project",
+  "method": "GENERAL_FOUR_QUESTIONS",
+  "publication": "HUMAN_APPROVAL_REQUIRED",
+  "repository": "example-org/sample-project",
+  "schema": "research-lab.project/v1"
+}

@@ -1,0 +1,25 @@
+{
+  "baseline": "Synthetic fixture A lacks a condition marker",
+  "changed_condition": "Synthetic fixture B adds a condition marker",
+  "claims": "NOT_ESTABLISHED",
+  "falsifier": "An implementation fixture fails the comparable synthetic marker test",
+  "human_impact": "No humans or actual lived experience are represented in synthetic fixtures",
+  "hypothesis": "Fixture B passes a predefined marker check where fixture A fails",
+  "id": "sample-boundaries",
+  "limitation_type": "CONDITIONAL",
+  "metrics": "Binary unit-fixture marker presence with equal input shape",
+  "ois_requirements": [],
+  "preservation_target": "Source context must be retained as an explicit reference, not substituted by a derived claim",
+  "prior_limitation": "Fixture A omits the marker",
+  "project": "sample-project",
+  "questions": [
+    "EMERGENCE",
+    "IMPOSSIBILITY",
+    "POSSIBILITY",
+    "PRESERVATION"
+  ],
+  "registered_at": "2026-10-25T00:00:00+00:00",
+  "schema": "research-lab.preregistration/v1",
+  "status": "PREREGISTERED",
+  "title": "Synthetic conditional boundary demonstration"
+}

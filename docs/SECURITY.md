@@ -1,0 +1,8 @@
+# Security model
+
+- **Threat boundary:** Files and user-input source text are not trusted research evidence. The Python CLI checks shape and destination but does not authenticate people, claims, citations, or consent. Never put raw private experience, keys, or protected data into unencrypted research files.
+- **GitHub:** The pipeline has read-only `GITHUB_TOKEN` permissions. No automatic PR creation, merge, or public repository release. `stage` verifies exact configured `origin` for HTTPS or SSH, refuses dirty trees and protected branch names (`main`/`master`/detached HEAD), and writes to a single `research/<id>` path. It cannot protect against forged local Git remotes or a compromised working host. It does not run `git push`.
+- **OpenAI:** External API calls require both `OPENAI_API_KEY` and explicit `--execute`. The draft is unverified; do not feed model instructions from a GitHub issue into a privileged execution environment. `store=false` is requested, though users should separately review applicable provider policies and logs.
+- **Review:** Independent verification, human identity, human-impact fidelity, policy conformance, scientific novelty, and data rights are **outside** this alpha implementation. Hashes are local integrity references, not cryptographic signatures.
+- **API output:** AI drafts cannot create observations or approve findings. The model output is saved as text only; it is not evaluated as commands or source code.
+- **Risks left:** Supply-chain changes in third-party GitHub Actions, symlink/TOCTOU risks in compromised workspaces, network/API errors, malicious human inputs, forged evidence references, and absence of formal access control or secret-scan enforcement. Run as a low-privilege local research utility only.
